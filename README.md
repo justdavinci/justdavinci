@@ -1,45 +1,42 @@
-### Olá, você pode me chamar de JustDaVinci! 👋
+# Hi, I'm JustDaVinci 👋
 
-SOU APAIXONADO POR CONHECIMENTO, por isso o "DaVinci". Uma referência a um dos meus
-grandes ídolos.
+**AI Engineer (in training)** — building with TypeScript, JavaScript, and LLM APIs.
 
-## INTERESSES GERAIS:
-- 🏛️ Filosofia
-- ⚕️ Medicina
-- 🧠 Cognição & Performance
-- 👨‍🔬 Tecnologia em geral...
+Passionate about learning — hence "DaVinci", a nod to one of my heroes.
 
-## 🖥️ PROGRAMAÇÃO:
-💻Typescript/Javascript | 🐍Python
+## Stack
 
-- 🤖 Criação de BOTS
-- 🎬 Desenvolvimento de SaaS
+**Languages**
+- TypeScript · JavaScript
 
-<h2>Linguagens</h2>
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title="JavaScript" width="40" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" title="TypeScript" width="40" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" width="40" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" title="HTML5" width="40" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" title="CSS3" width="40" height="40"/>
-</p>
+**Runtime & tools**
+- Node.js · Git · VS Code
 
-<h2>Frameworks</h2>
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" title="NodeJS" width="40" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" title="Express.JS" width="40" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" title="ReactJS" width="40" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" title="TailwindCSS" width="40" height="40"/>
-</p>
+**Currently learning**
+- Next.js (App Router) · Vercel AI SDK · Zod · Supabase (Postgres + pgvector)
+- Evals (promptfoo) · Observability (Langfuse) · Vitest
 
-<h3>Ferramentas</h3>
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" title="Docker" width="40" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" title="VS Code" width="40" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firefox/firefox-original.svg" title="Firefox" width="40" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/markdown/markdown-original.svg" title="Markdown" width="40" height="40"/>
-</p>
+**Exploring**
+- Python (reading only, for now)
+- Docker · React · Tailwind · Express
 
+## Interests
 
-## Estatísticas do GitHub
+- 🏛️ Philosophy
+- 📚 Trivium & Classical Education
+- 🧠 Cognition & Performance
+- 👨‍🔬 Technology in general
+
+## What I'm building
+
+- 🤖 Chatbots with LLM APIs
+- 🎬 SaaS projects
+
+## GitHub Stats
 [![justdavinci's GitHub stats](https://github-readme-stats.vercel.app/api?username=justdavinci)](https://github.com/justdavinci/github-readme-stats)
+
+
+
+
+
+
