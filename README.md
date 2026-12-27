@@ -66,19 +66,17 @@ Passionate about knowledge and intellectual development — hence "DaVinci", a t
 - 🧠 Cognitive Science & Human Performance
 - 🔬 Science & Technology
 
+
 ## GitHub Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=justdavinci&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=justdavinci&show_icons=true&theme=transparent&hide_border=true" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=justdavinci&layout=compact&theme=transparent&hide_border=true" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=justdavinci&layout=compact&theme=transparent&hide_border=true" />
 
 </div>
 
----
-
-<div align="center">
 
 *Ars longa, vita brevis.*
 
